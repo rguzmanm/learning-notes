@@ -118,7 +118,3 @@ Hiding an element is **not** a security measure. The backend must also check the
 ## Components
 
 A component is technically a special kind of directive that has its own template. The main distinction is that **components define a piece of UI**, while **attribute directives enhance existing UI** and **structural directives manipulate the DOM**
-
-# Directive Composition
-
-https://angular.dev/guide/directives/directive-composition-api
